@@ -1,0 +1,17 @@
+C:\Users\denie\source\repos\TanksGame\TanksGame\obj\Debug\net10.0\TanksGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\denie\source\repos\TanksGame\TanksGame\obj\Debug\net10.0\TanksGame.AssemblyInfoInputs.cache
+C:\Users\denie\source\repos\TanksGame\TanksGame\obj\Debug\net10.0\TanksGame.AssemblyInfo.cs
+C:\Users\denie\source\repos\TanksGame\TanksGame\obj\Debug\net10.0\TanksGame.csproj.CoreCompileInputs.cache
+C:\Users\denie\source\repos\TanksGame\TanksGame\bin\Debug\net10.0\TanksGame.exe
+C:\Users\denie\source\repos\TanksGame\TanksGame\bin\Debug\net10.0\TanksGame.deps.json
+C:\Users\denie\source\repos\TanksGame\TanksGame\bin\Debug\net10.0\TanksGame.runtimeconfig.json
+C:\Users\denie\source\repos\TanksGame\TanksGame\bin\Debug\net10.0\TanksGame.dll
+C:\Users\denie\source\repos\TanksGame\TanksGame\bin\Debug\net10.0\TanksGame.pdb
+C:\Users\denie\source\repos\TanksGame\TanksGame\obj\Debug\net10.0\TanksGame.dll
+C:\Users\denie\source\repos\TanksGame\TanksGame\obj\Debug\net10.0\refint\TanksGame.dll
+C:\Users\denie\source\repos\TanksGame\TanksGame\obj\Debug\net10.0\TanksGame.pdb
+C:\Users\denie\source\repos\TanksGame\TanksGame\obj\Debug\net10.0\TanksGame.genruntimeconfig.cache
+C:\Users\denie\source\repos\TanksGame\TanksGame\obj\Debug\net10.0\ref\TanksGame.dll
+C:\Users\denie\source\repos\TanksGame\TanksGame\bin\Debug\net10.0\Levels\level1.txt
+C:\Users\denie\source\repos\TanksGame\TanksGame\bin\Debug\net10.0\Levels\level2.txt
+C:\Users\denie\source\repos\TanksGame\TanksGame\bin\Debug\net10.0\Levels\level3.txt
